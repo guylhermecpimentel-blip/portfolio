@@ -204,3 +204,46 @@ a:focus-visible {
         height: 180px;
     }
 }
+
+
+
+/* APRESENTAÇÃO COM FOTO AO LADO */
+
+.about-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.profile-photo {
+    width: 145px;
+    height: 145px;
+    min-width: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0;
+    border: 3px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-text p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .about-layout {
+        gap: 15px;
+    }
+
+    .profile-photo {
+        width: 100px;
+        height: 100px;
+        min-width: 100px;
+    }
+}
