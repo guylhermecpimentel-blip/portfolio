@@ -247,3 +247,40 @@ a:focus-visible {
         min-width: 100px;
     }
 }
+
+.about-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    min-width: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-text p {
+    margin-top: 0;
+}
+
+@media (max-width: 700px) {
+    .about-layout {
+        flex-direction: column;
+    }
+
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+        min-width: 120px;
+    }
+}
